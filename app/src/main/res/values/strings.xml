@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ನಮ್ಮ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್</string>
+    <string name="app_name_en">Namma Platform</string>
+    <string name="select_station">ನಿಮ್ಮ ನಿಲ್ದಾಣ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="select_station_en">Select Your Station</string>
+    <string name="next_trains">ಮುಂದಿನ ರೈಲುಗಳು</string>
+    <string name="next_trains_en">Upcoming Trains</string>
+    <string name="platform">ಪ್ಲಾಟ್‌ಫಾರ್ಮ್</string>
+    <string name="platform_en">Platform</string>
+    <string name="coach_layout">ಕೋಚ್ ಸ್ಥಾನ</string>
+    <string name="coach_layout_en">Coach Layout</string>
+    <string name="help_me">ಸಹಾಯ ಮಾಡಿ</string>
+    <string name="help_me_en">Help Me (Kannada Audio)</string>
+    <string name="general_coach">ಜನರಲ್ ಕೋಚ್</string>
+    <string name="ladies_coach">ಮಹಿಳಾ ಕೋಚ್</string>
+    <string name="engine">ಎಂಜಿನ್</string>
+    <string name="sleeper">ಸ್ಲೀಪರ್</string>
+    <string name="ac_coach">ಎಸಿ ಕೋಚ್</string>
+    <string name="arriving_on">ಬರುತ್ತಿದೆ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್</string>
+    <string name="tap_to_announce">ಘೋಷಣೆ ಕೇಳಲು ಒತ್ತಿ</string>
+    <string name="search_station">ನಿಲ್ದಾಣ ಹುಡುಕಿ…</string>
+    <string name="back">ಹಿಂದೆ</string>
+    <string name="train_number">ರೈಲು ಸಂಖ್ಯೆ</string>
+    <string name="arrival_time">ಆಗಮನ ಸಮಯ</string>
+    <string name="destination">ಗಮ್ಯ</string>
+    <string name="stand_near">ಇಲ್ಲಿ ನಿಲ್ಲಿ</string>
+</resources>

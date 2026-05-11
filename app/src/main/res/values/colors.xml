@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Blue/Yellow Railway Theme -->
+    <color name="primary_blue">#0A1F5C</color>
+    <color name="primary_blue_dark">#060E2E</color>
+    <color name="primary_blue_medium">#1A3A8F</color>
+    <color name="accent_yellow">#FFD700</color>
+    <color name="accent_yellow_dark">#E6B800</color>
+    <color name="accent_yellow_light">#FFF0A0</color>
+
+    <!-- UI Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="off_white">#F5F7FF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0C4DE</color>
+    <color name="text_dark">#0A1F5C</color>
+    <color name="divider">#2A4A8F</color>
+
+    <!-- Coach Colors -->
+    <color name="coach_engine">#FF4444</color>
+    <color name="coach_general">#FFD700</color>
+    <color name="coach_ladies">#FF69B4</color>
+    <color name="coach_sleeper">#44AAFF</color>
+    <color name="coach_ac">#00CC88</color>
+    <color name="coach_pantry">#FF8C00</color>
+
+    <!-- Status Colors -->
+    <color name="status_on_time">#00CC88</color>
+    <color name="status_late">#FF6B35</color>
+    <color name="platform_badge">#FFD700</color>
+
+    <!-- Card/Surface -->
+    <color name="card_surface">#142B6F</color>
+    <color name="card_surface_light">#1E3A8A</color>
+    <color name="bottom_nav_bg">#060E2E</color>
+
+    <!-- Splash -->
+    <color name="splash_bg">#0A1F5C</color>
+</resources>

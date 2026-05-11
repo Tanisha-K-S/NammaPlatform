@@ -1,0 +1,235 @@
+{
+  "stations": [
+    {
+      "id": "UBL",
+      "nameKannada": "ಹುಬ್ಬಳ್ಳಿ",
+      "nameEnglish": "Hubballi",
+      "code": "UBL",
+      "trains": [
+        {
+          "id": "16591",
+          "number": "16591",
+          "nameKannada": "ಹಂಪಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "nameEnglish": "Hampi Express",
+          "destinationKannada": "ಬೆಂಗಳೂರು",
+          "destinationEnglish": "Bengaluru",
+          "arrivalTime": "06:30",
+          "platformNumber": 1,
+          "standNearKannada": "S2 ಕೋಚ್ ಹತ್ತಿರ ನಿಲ್ಲಿ",
+          "standNearEnglish": "Stand near S2 coach",
+          "announcementKannada": "ಗಮನ ಕೊಡಿ, ರೈಲು ಸಂಖ್ಯೆ 16591, ಹಂಪಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಬೆಂಗಳೂರಿಗೆ ಹೋಗುವ ರೈಲು, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸಂಖ್ಯೆ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ. ಜನರಲ್ ಕೋಚ್ ಪ್ರಯಾಣಿಕರು S2 ಕೋಚ್ ಹತ್ತಿರ ನಿಲ್ಲಿ.",
+          "coaches": [
+            {"type": "ENGINE", "label": "ENG", "isHighlighted": false},
+            {"type": "GENERAL", "label": "GEN", "isHighlighted": true},
+            {"type": "LADIES", "label": "GEN-L", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S1", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S2", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S3", "isHighlighted": false},
+            {"type": "AC", "label": "B1", "isHighlighted": false},
+            {"type": "AC", "label": "A1", "isHighlighted": false}
+          ]
+        },
+        {
+          "id": "17307",
+          "number": "17307",
+          "nameKannada": "ಬಾಸ್ಸಾ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "nameEnglish": "Basava Express",
+          "destinationKannada": "ಬೆಂಗಳೂರು",
+          "destinationEnglish": "Bengaluru",
+          "arrivalTime": "09:15",
+          "platformNumber": 2,
+          "standNearKannada": "GEN ಕೋಚ್ ಹತ್ತಿರ ನಿಲ್ಲಿ",
+          "standNearEnglish": "Stand near GEN coach",
+          "announcementKannada": "ಗಮನ ಕೊಡಿ, ರೈಲು ಸಂಖ್ಯೆ 17307, ಬಾಸ್ಸಾ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಬೆಂಗಳೂರಿಗೆ ಹೋಗುವ ರೈಲು, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸಂಖ್ಯೆ ಎರಡಕ್ಕೆ ಬರುತ್ತಿದೆ. ಜನರಲ್ ಕೋಚ್ ಪ್ರಯಾಣಿಕರು GEN ಕೋಚ್ ಹತ್ತಿರ ನಿಲ್ಲಿ.",
+          "coaches": [
+            {"type": "ENGINE", "label": "ENG", "isHighlighted": false},
+            {"type": "GENERAL", "label": "GEN", "isHighlighted": true},
+            {"type": "LADIES", "label": "GEN-L", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S1", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S2", "isHighlighted": false},
+            {"type": "AC", "label": "B1", "isHighlighted": false}
+          ]
+        },
+        {
+          "id": "56902",
+          "number": "56902",
+          "nameKannada": "ಧಾರವಾಡ ಪ್ಯಾಸೆಂಜರ್",
+          "nameEnglish": "Dharwad Passenger",
+          "destinationKannada": "ಧಾರವಾಡ",
+          "destinationEnglish": "Dharwad",
+          "arrivalTime": "11:45",
+          "platformNumber": 3,
+          "standNearKannada": "GEN ಕೋಚ್ ಹತ್ತಿರ ನಿಲ್ಲಿ",
+          "standNearEnglish": "Stand near GEN coach",
+          "announcementKannada": "ಗಮನ ಕೊಡಿ, ರೈಲು ಸಂಖ್ಯೆ 56902, ಧಾರವಾಡ ಪ್ಯಾಸೆಂಜರ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸಂಖ್ಯೆ ಮೂರಕ್ಕೆ ಬರುತ್ತಿದೆ.",
+          "coaches": [
+            {"type": "ENGINE", "label": "ENG", "isHighlighted": false},
+            {"type": "GENERAL", "label": "GEN", "isHighlighted": true},
+            {"type": "LADIES", "label": "GEN-L", "isHighlighted": false},
+            {"type": "GENERAL", "label": "GEN2", "isHighlighted": false}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DVG",
+      "nameKannada": "ದಾವಣಗೆರೆ",
+      "nameEnglish": "Davanagere",
+      "code": "DVG",
+      "trains": [
+        {
+          "id": "11301",
+          "number": "11301",
+          "nameKannada": "ಉದ್ಯಾನ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "nameEnglish": "Udyan Express",
+          "destinationKannada": "ಮುಂಬೈ",
+          "destinationEnglish": "Mumbai",
+          "arrivalTime": "07:20",
+          "platformNumber": 1,
+          "standNearKannada": "S1 ಕೋಚ್ ಹತ್ತಿರ ನಿಲ್ಲಿ",
+          "standNearEnglish": "Stand near S1 coach",
+          "announcementKannada": "ಗಮನ ಕೊಡಿ, ರೈಲು ಸಂಖ್ಯೆ 11301, ಉದ್ಯಾನ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಮುಂಬೈಗೆ ಹೋಗುವ ರೈಲು, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸಂಖ್ಯೆ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ.",
+          "coaches": [
+            {"type": "ENGINE", "label": "ENG", "isHighlighted": false},
+            {"type": "GENERAL", "label": "GEN", "isHighlighted": true},
+            {"type": "LADIES", "label": "GEN-L", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S1", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S2", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S3", "isHighlighted": false},
+            {"type": "AC", "label": "B1", "isHighlighted": false},
+            {"type": "AC", "label": "A1", "isHighlighted": false}
+          ]
+        },
+        {
+          "id": "16535",
+          "number": "16535",
+          "nameKannada": "ಗೋಲ್ ಗುಂಬಜ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "nameEnglish": "Gol Gumbaz Express",
+          "destinationKannada": "ಸೊಲ್ಲಾಪುರ",
+          "destinationEnglish": "Solapur",
+          "arrivalTime": "13:50",
+          "platformNumber": 2,
+          "standNearKannada": "GEN ಕೋಚ್ ಹತ್ತಿರ ನಿಲ್ಲಿ",
+          "standNearEnglish": "Stand near GEN coach",
+          "announcementKannada": "ಗಮನ ಕೊಡಿ, ರೈಲು ಸಂಖ್ಯೆ 16535, ಗೋಲ್ ಗುಂಬಜ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಸೊಲ್ಲಾಪುರಕ್ಕೆ ಹೋಗುವ ರೈಲು, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸಂಖ್ಯೆ ಎರಡಕ್ಕೆ ಬರುತ್ತಿದೆ.",
+          "coaches": [
+            {"type": "ENGINE", "label": "ENG", "isHighlighted": false},
+            {"type": "GENERAL", "label": "GEN", "isHighlighted": true},
+            {"type": "LADIES", "label": "GEN-L", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S1", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S2", "isHighlighted": false},
+            {"type": "AC", "label": "B1", "isHighlighted": false}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BGK",
+      "nameKannada": "ಬಾಗಲಕೋಟೆ",
+      "nameEnglish": "Bagalkot",
+      "code": "BGK",
+      "trains": [
+        {
+          "id": "16557",
+          "number": "16557",
+          "nameKannada": "ರಾಣಿ ಚೆನ್ನಮ್ಮ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "nameEnglish": "Rani Chennamma Express",
+          "destinationKannada": "ಬೆಂಗಳೂರು",
+          "destinationEnglish": "Bengaluru",
+          "arrivalTime": "08:10",
+          "platformNumber": 1,
+          "standNearKannada": "GEN ಕೋಚ್ ಹತ್ತಿರ ನಿಲ್ಲಿ",
+          "standNearEnglish": "Stand near GEN coach",
+          "announcementKannada": "ಗಮನ ಕೊಡಿ, ರೈಲು ಸಂಖ್ಯೆ 16557, ರಾಣಿ ಚೆನ್ನಮ್ಮ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಬೆಂಗಳೂರಿಗೆ ಹೋಗುವ ರೈಲು, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸಂಖ್ಯೆ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ. ಜನರಲ್ ಕೋಚ್ ಪ್ರಯಾಣಿಕರು GEN ಕೋಚ್ ಹತ್ತಿರ ನಿಲ್ಲಿ.",
+          "coaches": [
+            {"type": "ENGINE", "label": "ENG", "isHighlighted": false},
+            {"type": "GENERAL", "label": "GEN", "isHighlighted": true},
+            {"type": "LADIES", "label": "GEN-L", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S1", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S2", "isHighlighted": false},
+            {"type": "AC", "label": "B1", "isHighlighted": false}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GDG",
+      "nameKannada": "ಗದಗ",
+      "nameEnglish": "Gadag",
+      "code": "GDG",
+      "trains": [
+        {
+          "id": "17418",
+          "number": "17418",
+          "nameKannada": "ತಿರುಪತಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "nameEnglish": "Tirupati Express",
+          "destinationKannada": "ತಿರುಪತಿ",
+          "destinationEnglish": "Tirupati",
+          "arrivalTime": "10:30",
+          "platformNumber": 1,
+          "standNearKannada": "S1 ಕೋಚ್ ಹತ್ತಿರ ನಿಲ್ಲಿ",
+          "standNearEnglish": "Stand near S1 coach",
+          "announcementKannada": "ಗಮನ ಕೊಡಿ, ರೈಲು ಸಂಖ್ಯೆ 17418, ತಿರುಪತಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸಂಖ್ಯೆ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ.",
+          "coaches": [
+            {"type": "ENGINE", "label": "ENG", "isHighlighted": false},
+            {"type": "GENERAL", "label": "GEN", "isHighlighted": true},
+            {"type": "LADIES", "label": "GEN-L", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S1", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S2", "isHighlighted": false},
+            {"type": "AC", "label": "B1", "isHighlighted": false}
+          ]
+        },
+        {
+          "id": "56904",
+          "number": "56904",
+          "nameKannada": "ಗದಗ ಪ್ಯಾಸೆಂಜರ್",
+          "nameEnglish": "Gadag Passenger",
+          "destinationKannada": "ಹೊಸಪೇಟೆ",
+          "destinationEnglish": "Hosapete",
+          "arrivalTime": "15:00",
+          "platformNumber": 2,
+          "standNearKannada": "GEN ಕೋಚ್ ಹತ್ತಿರ ನಿಲ್ಲಿ",
+          "standNearEnglish": "Stand near GEN coach",
+          "announcementKannada": "ಗಮನ ಕೊಡಿ, ರೈಲು ಸಂಖ್ಯೆ 56904, ಗದಗ ಪ್ಯಾಸೆಂಜರ್, ಹೊಸಪೇಟೆಗೆ ಹೋಗುವ ರೈಲು, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸಂಖ್ಯೆ ಎರಡಕ್ಕೆ ಬರುತ್ತಿದೆ.",
+          "coaches": [
+            {"type": "ENGINE", "label": "ENG", "isHighlighted": false},
+            {"type": "GENERAL", "label": "GEN", "isHighlighted": true},
+            {"type": "LADIES", "label": "GEN-L", "isHighlighted": false},
+            {"type": "GENERAL", "label": "GEN2", "isHighlighted": false}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HPT",
+      "nameKannada": "ಹೊಸಪೇಟೆ",
+      "nameEnglish": "Hosapete",
+      "code": "HPT",
+      "trains": [
+        {
+          "id": "11014",
+          "number": "11014",
+          "nameKannada": "ಕೋಯಿಂಬತ್ತೂರ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "nameEnglish": "Coimbatore Express",
+          "destinationKannada": "ಕೋಯಿಂಬತ್ತೂರ್",
+          "destinationEnglish": "Coimbatore",
+          "arrivalTime": "12:20",
+          "platformNumber": 1,
+          "standNearKannada": "GEN ಕೋಚ್ ಹತ್ತಿರ ನಿಲ್ಲಿ",
+          "standNearEnglish": "Stand near GEN coach",
+          "announcementKannada": "ಗಮನ ಕೊಡಿ, ರೈಲು ಸಂಖ್ಯೆ 11014, ಕೋಯಿಂಬತ್ತೂರ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸಂಖ್ಯೆ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ.",
+          "coaches": [
+            {"type": "ENGINE", "label": "ENG", "isHighlighted": false},
+            {"type": "GENERAL", "label": "GEN", "isHighlighted": true},
+            {"type": "LADIES", "label": "GEN-L", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S1", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S2", "isHighlighted": false},
+            {"type": "SLEEPER", "label": "S3", "isHighlighted": false},
+            {"type": "AC", "label": "B1", "isHighlighted": false},
+            {"type": "AC", "label": "A1", "isHighlighted": false}
+          ]
+        }
+      ]
+    }
+  ]
+}
